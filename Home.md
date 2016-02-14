@@ -1,1 +1,1 @@
-# Welcome to the Stack wiki!
+# Stack 2.0
